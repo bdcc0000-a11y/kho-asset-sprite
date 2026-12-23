@@ -1,0 +1,86 @@
+{
+ "total": 7050,
+ "updated": "23/12/2026",
+ "collections": [
+  {
+   "id": "lang-chien",
+   "name": "Tam Quốc Lang Chiến",
+   "count": 2461
+  },
+  {
+   "id": "xianxia",
+   "name": "Xianxia Pixel Pack",
+   "count": 3509
+  },
+  {
+   "id": "hundred-generals",
+   "name": "Hundred Generals",
+   "count": 98
+  },
+  {
+   "id": "daimac",
+   "name": "Đại Mạc",
+   "count": 113
+  },
+  {
+   "id": "ngatru",
+   "name": "Ngạ Trụ",
+   "count": 116
+  },
+  {
+   "id": "jimxum",
+   "name": "Jimxum",
+   "count": 94
+  },
+  {
+   "id": "dieuduyen",
+   "name": "Điệp Duyên",
+   "count": 90
+  },
+  {
+   "id": "hac-giap",
+   "name": "Hắc Giáp Kỵ Sĩ",
+   "count": 52
+  },
+  {
+   "id": "camilla",
+   "name": "Camilla",
+   "count": 54
+  },
+  {
+   "id": "azelle",
+   "name": "Azelle",
+   "count": 48
+  },
+  {
+   "id": "rig-3tier",
+   "name": "Rig 3 Tier (Emerald/Rose/Paladin…)",
+   "count": 236
+  },
+  {
+   "id": "master-sheet-parts",
+   "name": "Mảnh Rig Quan Vũ / Lữ Bố / Tôn Quyền",
+   "count": 65
+  },
+  {
+   "id": "thap-idle",
+   "name": "Tháp Idle Vô Tận",
+   "count": 4
+  },
+  {
+   "id": "master-sheet",
+   "name": "Master Sheet / Ảnh tạo nhân vật",
+   "count": 20
+  },
+  {
+   "id": "asset-roi",
+   "name": "Asset rời khác (StickWar, nguyên người…)",
+   "count": 11
+  },
+  {
+   "id": "ban-thu",
+   "name": "Bản thử — chưa duyệt",
+   "count": 79
+  }
+ ]
+}
