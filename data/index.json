@@ -1,5 +1,5 @@
 {
- "total": 7050,
+ "total": 8652,
  "updated": "23/12/2026",
  "collections": [
   {
@@ -81,6 +81,21 @@
    "id": "ban-thu",
    "name": "Bản thử — chưa duyệt",
    "count": 79
+  },
+  {
+   "id": "than-dieu-hiep-lu",
+   "name": "Thần Điêu Hiệp Lữ",
+   "count": 1218
+  },
+  {
+   "id": "character-asset-pack",
+   "name": "Character Asset Pack (16 nhân vật)",
+   "count": 351
+  },
+  {
+   "id": "stickwar-nguoi-que",
+   "name": "StickWar Người Que",
+   "count": 33
   }
  ]
 }

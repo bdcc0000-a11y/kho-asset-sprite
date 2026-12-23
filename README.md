@@ -14,3 +14,4 @@ Trang thư viện toàn bộ asset sprite trong kho của TINA: nhân vật, ch�
 - **Xianxia Pixel Pack** của willYEE — CC0.
 - **Hundred Generals** của bbjohn — free to use.
 - Các bộ còn lại là asset trong kho của TINA (Tam Quốc Lang Chiến, Đại Mạc, Ngạ Trụ, Jimxum, Điệp Duyên, Hắc Giáp Kỵ Sĩ, Camilla, Azelle và các rig 3 tier…).
+- Bổ sung 23/12/2026: **Thần Điêu Hiệp Lữ** (sprite Dương Quá/Tiểu Long Nữ/Lý Mạc Sầu/Quách Tương/Cổ Mộ qua 16 chương, đã gắn game), **Character Asset Pack** (16 nhân vật: Cung binh, Vô Đương, Kiếm Vương, Kỵ Sĩ, Nữ Kiếm Thánh, Pháp Sư… — sprite/VFX/icon/chân dung/banner) và **StickWar Người Que** (Kiếm Sĩ v11, Lính Thương v4, Lính Cung v4). Đã lọc trùng bằng hash với toàn bộ kho cũ.
